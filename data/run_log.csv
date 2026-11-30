@@ -373,3 +373,20 @@ run_at,step,status,detail,credits_used
 2026-11-29 16:19 UTC,detect_changes,ok,0 changes logged,0
 2026-11-29 16:19 UTC,build_tracker,failed,AttributeError: 'MergedCell' object attribute 'value' is read-only,0
 2026-11-29 16:19 UTC,run_all,done,workbook rebuilt in output/,0
+2026-11-30 19:10 UTC,run_all,start,full,0
+2026-11-30 19:10 UTC,sync_from_excel,ok,0 edited cells and 0 new rows taken from onedrive_copy.xlsx,0
+2026-11-30 19:10 UTC,owner_layout,ok,1928 layout changes kept from the OneDrive copy,0
+2026-11-30 19:10 UTC,onedrive,ok,pulled edits from OneDrive copy (0 changes taken),0
+2026-11-30 19:10 UTC,sync_from_excel,skipped,Ethos_European_DC_Intelligence_Tracker.xlsx not found,0
+2026-11-30 19:17 UTC,check_sources,ok,"OK 98, OK (reader) 6, OK (archive) 1, BLOCKED 0, BROKEN 0, ERROR 0",0
+2026-11-30 19:17 UTC,refresh_grid_data,ok,25 months; latest 2026-10 = 48.5% renewable,0
+2026-11-30 19:19 UTC,grid_markets,ok,"8 markets, 13 months",0
+2026-11-30 19:20 UTC,news_watch,ok,"RSS: 29 queries ({'serp_news': 29}), 29 new articles, 0 failed",0
+2026-11-30 19:21 UTC,tender_watch,ok,"TED: 81 matches, 0 new (API total 96); FTS: 1 matches, 0 new",0
+2026-11-30 19:33 UTC,auto_update,ok,"25 projects checked with AI Mode, 14 facts auto-applied (verified on source page), 34 sent for review; 6 new projects added, 8 possible new projects for review",32
+2026-11-30 19:40 UTC,enrich,credits,SerpApi searches used by enrichment,29
+2026-11-30 19:41 UTC,enrich,ok,news summarised 29; tenders triaged 0; events rated 0; jobs 3 new; events failed: name 'requests' is not defined; gaps asked 3; policy proposals 20; prices filled 1; source dates 8; accounts noted 10; briefing written,0
+2026-11-30 19:44 UTC,next_actions,ok,35 suggestions; Gemini rewrote 25,0
+2026-11-30 19:44 UTC,detect_changes,ok,16 changes logged,0
+2026-11-30 19:44 UTC,build_tracker,failed,AttributeError: 'MergedCell' object attribute 'value' is read-only,0
+2026-11-30 19:44 UTC,run_all,done,workbook rebuilt in output/,0

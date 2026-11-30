@@ -1,4 +1,481 @@
 date,item_id,item_name,query,summary,references,flags,review_status
+2026-11-30,P-DE-06,Langenhorn Data Center Project,"Latest status of the Langenhorn Data Center Project data centre by Uniq Land in Langenhorn, Schleswig-Holstein, Germany: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","### Project Overview: Langenhorn Data Center
+
+- Developer / Partner: UNIQ LAND Development GmbH in cooperation with Erschließungsgesellschaft Nordfriesland \(EG.NF\).
+- Location: Langenhorn \(North Frisia district / Schleswig\-Holstein, Germany\)—initially targeted in the Mönkebüll / Sikkeackerweg industrial area, with alternative sites kept under review. [0] [1]
+
+### Key Project Metrics & Status
+
+- Capacity \(Grid / Connected Load\):
+  - Planned initial connection capacity of up to 150 MW, with potential future expansion up to 300 MW \(contingent upon local electricity grid upgrades\).
+- Investment:
+  - Specific total private capital investment figures have not been formally disclosed in public filings.
+- Planning Permit / Council Approval Date:
+  - The Langenhorn municipal council passed a preliminary resolution \(Aufstellungsbeschluss for development plan No. 32 ""Sikkeackerweg""\) in April 2026, followed by an unanimous council vote on August 26, 2026, to officially advance the zoning and planning approval procedure \(Bauleitplanverfahren\).
+- Construction Start:
+  - Scheduled to begin in March 2028 at the earliest.
+- Expected Opening:
+  - Not yet formally specified by the developers \(pending full zoning finalisation and grid reinforcement timelines\).
+- Architects, Engineers & Contractors:
+  - Facade Concept / Architects: Spine Architects \(Hamburg, Germany\) working alongside UNIQ LAND Development GmbH.
+  - Co\-Developer: Erschließungsgesellschaft Nordfriesland \(EG.NF\).
+
+### Key Design & Infrastructure Highlights
+
+- Power Source: Intended to draw direct energy from regional wind farms, subject to grid expansion.
+- Cooling & Sustainability: Designed with a waterless closed\-loop cooling system and a waste\-heat recovery integration plan.
+
+Sources: Reported via [Da","Data center in Langenhorn, Germany, receives provisional approval ...: https://www.datacenterdynamics.com/en/news/data-center-in-langenhorn-germany-receives-provisional-approval-from-municipal-authorities/ | Uniq Land plant Rechenzentrum mit 150 MW Anschlussleistung: https://www.datacenter-insider.de/uniq-land-plant-rechenzentrum-mit-150-mw-anschlussleistung-a-70f6394ccdda1ae326eb406a505a82a7/",Sent to the Review tab: capacity_basis,In Review tab
+2026-11-30,P-FR-04,Verne / Ardian Group (Paris-Villaroche),"Latest status of the Verne / Ardian Group (Paris-Villaroche) data centre by Verne (backed by Ardian group) in Réau, France: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","### Project Overview & Status
+
+Verne \(backed by private equity firm Ardian\) announced plans for a large\-scale low\-carbon digital infrastructure and AI campus located in the Paris\-Villaroche business zone in Réau, Seine\-et\-Marne, France. [0] [1] [2]
+
+### Key Project Specifications
+
+- Target Capacity: [0] [1] [2]
+  - Total Campus Target: 500 MW
+  - First Phase / Tranche: 200 MW to 250 MW projected by 2030 [0] [1] [2]
+- Estimated Investment: Up to €5 billion [0] [3]
+- Land Footprint: Approximately 38 hectares reserved within a 150\-hectare sector of the Paris\-Villaroche zone [1]
+- Facility Scale: Planned layout includes approximately 4 main buildings with an estimated employment of around 300 jobs. [1]
+
+### Timeline & Milestones
+
+- Announcement Date: June 1, 2026 \(unveiled during the Choose France summit\).
+- Public Consultation: Pre\-project public consultation \(run by the municipality of Réau and the EPA Sénart planning agency\) took place from September 24 to November 3, 2026.
+- Planning Permit Date: Building/planning permit applications are anticipated in early 2027.
+- Construction Start: To follow formal permitting approvals post\-2027.
+- Expected Opening / Commissioning: First phase targeted around 2030–2031. [0] [1] [2] [3] [4]
+
+### Contractors, Engineers & Architects
+
+- Lead Developers/Operators: Verne \(operating strategy\) & Ardian \(financial backing / infrastructure arm\).
+- Local Planning Authorities / Partners: EPA Sénart and the municipality of Réau.
+- Architects / Engineering Contractors: Specific architectural or general contractor firms for the Réau build have not yet been publicly designated or finalized in official filings as of late 2026 \(the project is completing initial municipal/zoning consultations\). [0] [1] [2] [4]
+
+### Sources & Dates","A l'occasion de Choose France, Ardian et Verne annoncent le ...: https://www.ardian.com/fr/actualites-perspectives/communiques-de-presse/loccasion-de-choose-france-ardian-et-verne-annoncent | Data Centers in France: Consultations, Permits and Appeals (2026): https://gridreadiness.com/blog/france-data-center-opposition-tracker.html | France AI Data Center Project Tracker: Announced, Authorised, In ...: https://gridreadiness.com/blog/france-ai-data-center-project-tracker.html | News: At Choose France, Ardian and Verne announce plans for a digital infrastructure campus in Île-de-France to strengthen Europe’s industrial and AI capacity: https://www.verne.co/news/news-at-choose-france-ardian-and-verne-announce-plans-for-a-digital-infrastructure-campus-in-%C3%AEle-de-france-to-strengthen-europes-industrial-and-ai-capacity | Ardian and Verne Plan 500MW AI Data Centre Hub in €5bn Deal: https://datacentremagazine.com/news/ardian-and-verne-plan-500mw-ai-data-centre-hub-in-5bn-deal",Sent to the Review tab: capacity_basis,In Review tab
+2026-11-30,P-UK-04,Redhill Data Centre campus expansion,"Latest status of the Redhill Data Centre campus expansion data centre by Castleforge and Galaxy Data Centers in Redhill, Surrey, United Kingdom: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","Here is the latest status of the Redhill Data Centre campus expansion project in Redhill, Surrey, \[Highlight start\] developed through the joint venture between Castleforge and Galaxy Data Centers \[Highlight end\] : [0]
+
+### Project Overview & Capacity
+
+- Capacity: A new 15 MW data centre development featuring four data halls. [0]
+- Campus Scale: Located on a 3.1\-hectare site at the Foxboro Business Park / Holmethorpe Industrial Estate \(Units 2/3\). The existing campus spans 11,800 square metres across three buildings. [0] [1] [2]
+- Sustainability Features: Designed to achieve a 'Very Good' BREEAM rating, incorporating low\- and zero\-carbon technologies and supporting a local waste heat recovery initiative. [0]
+
+### Investment & Financials
+
+- Initial Acquisition: £100 million\-plus investment in the existing Redhill Data Centre campus \(acquired in December 2024\).
+- Expansion Investment: Follow\-on investment of £200 million for the new phase.
+- Gross Project Value: Total gross project value estimated at around £500 million. [0]
+
+### Timeline & Milestones
+
+- Planning Permit / Approval Date: Full planning consent was officially granted following approval by Reigate & Banstead Borough Council's Planning Committee in April / May 2026 \(application ref: 25/02312/F, approved around 10 April 2026\). [0] [1] [2]
+- Construction Start & Expected Opening: Detailed construction timelines following the spring 2026 consent are moving forward, with roll\-out schedules aligned to meet rising edge, hyperscale, and enterprise demand in the London market. [2]
+
+### Project Team \(Architects, Engineers & Contractors\)
+
+- MEP Engineering: Red Engineering
+- Sustainability Consultants: Red Engineering
+- Cost Management / Quantity Surveying \(QS\): Gardiner & Theobald
+- Project Managemen",Castleforge and Galaxy Data Centers to expand £500m Redhill ...: https://castleforge.com/news-media/castleforge-and-galaxy-data-centers-to-expand-500m-redhill-campus-near-london-serving-growing-demand-for-low-carbon-capacity/ | 25/02312/F VALID: 16.01.2026 APPLICANT: Castleforge Ltd AGENT: https://reigate-banstead.moderngov.co.uk/documents/s41588/Item%205%20-%2025.02312.F.pdf | Go: https://www.constructionenquirer.com/2026/05/07/go-ahead-for-another-giant-data-centre-at-redhill/,"Sent to the Review tab: permit, design_team",In Review tab
+2026-11-30,P-IT-02,Moncalieri Hyperscale Data Centre Project,"Latest status of the Moncalieri Hyperscale Data Centre Project data centre by Moncalieri Logistics in Moncalieri, Piedmont, Italy: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The Moncalieri Hyperscale Data Centre Project—planned by Moncalieri Logistics \(linked to real estate developer LCP\) at the former ILTE \(Industria Libraria Tipografica Editrice\) industrial site in Moncalieri, Piedmont, Italy—is currently in the public consultation and municipal technical review stage after plans were officially made public. [0] [1]
+
+### Key Project Specifications & Status
+
+| Attribute | Details | Source & Date |
+| --- | --- | --- |
+| Developer / Owner | Moncalieri Logistics \(associated with LCP, which acquired the site in 2022 for approx. €9 million / \~$9.9 million\) | DatacenterDynamics \(29 September 2026\) |
+| Location | Former ILTE industrial complex, Moncalieri, Piedmont, Italy \(270,000 sq m / \~2.9 million sq ft site\) across four buildings | DatacenterDynamics \(29 September 2026\) |
+| Capacity | 576 MW total planned electrical/grid\-level capacity \(not yet confirmed net operational IT capacity\) | DatacenterDynamics \(29 September 2026\) |
+| Estimated Investment | Not publicly itemized beyond the €9 million site acquisition cost; overall multi\-building hyperscale campus cost unconfirmed | DatacenterDynamics \(29 September 2026\) |
+| Planning Permit / Submission Date | Plans submitted and made public on 17 September 2026 \(reported by La Stampa and DatacenterDynamics\); undergoing municipal technical review and regional policy alignment \(as Piedmont drafts regional data centre legislation\) | DatacenterDynamics \(29 September 2026\) |
+| Construction Start Date | Not yet confirmed | DatacenterDynamics / Industry Updates \(2 October 2026\) |
+| Expected Opening Date | Not yet announced / unconfirmed | DatacenterDynamics \(29 September 2026\) |
+| Architects, Engineers, or Contractors | Specific architectural, engineering \(M&E/HV\), or gener",Plans unveiled for 'largest' data center in Italy - DCD: https://www.datacenterdynamics.com/en/news/plans-unveiled-for-largest-data-center-in-italy/ | Italy 576MW Data Centre Campus Planned in Moncalieri: https://www.linkedin.com/posts/luke-johnson-uneek_italy-a-potential-576mw-data-centre-campus-activity-7511704158643765248-KGCW,"Up to date (nothing new, or all changes verified and applied)",No action
+2026-11-30,P-ES-04,Microsoft La Muela campus,"Latest status of the Microsoft La Muela campus data centre by Microsoft in La Muela, Aragón, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","### Overview: Microsoft La Muela Data Centre Campus
+
+\[Highlight start\] Microsoft is developing a major multi\-site cloud and AI data center region across Aragón, Spain \[Highlight end\] , which includes a dedicated campus in La Muela \(Zaragoza\), alongside campuses in Villamayor de Gállego and Zaragoza. The La Muela project is situated in the Fase 5 del Polígono Centrovía. [0] [1]
+
+### Key Project Metrics & Status
+
+- Campus Land Area: \~146.88 hectares total, with the core data center footprint spanning roughly 936,857 m². Microsoft acquired 84.4 hectares of private industrial plots \(94 plots\) for roughly €14 million, plus subsequent municipal land assembly with La Muela Town Council. [0] [2]
+- Investment: Part of Microsoft’s broader multi\-billion\-euro commitment in Aragón \(with cumulative regional and national investment plans scaling past €5.3 billion to over €6.6\+ billion across its multi\-campus Aragón footprint\). [1] [3]
+- Capacity \(IT / Grid\): Specific individual IT/grid MW breakdowns for the La Muela subset have not been publicly itemized in isolation, though the aggregate Aragón multi\-campus deployment is scaled for hyper\-scale cloud and AI workloads. [1]
+- Planning Permit Date \(PIGA\): [0] [1]
+  - Declared of Regional Interest \(PIGA – Proyecto de Interés General de Aragón\) by the Government of Aragón.
+  - Initial approval for the Aragón campuses \(including La Muela\) was granted in November 2025. Final permit clearance paves the way for synchronized phase construction. [0] [1]
+- Construction Start: Slated to commence immediately following the final formal PIGA clearance for simultaneous phase execution across the three Aragón sites. [1]
+- Expected Opening: Phased rollout tracking through the mid\-to\-late 2020s, aligning with Microsoft’s broad",Microsoft La Muela Data Center in Zaragoza: https://www.datacentermap.com/spain/zaragoza/microsoft-la-muela/ | Microsoft Receives Approval for Data Center Campuses in Aragón ...: https://baxtel.com/news/microsoft-receives-approval-for-data-center-campuses-in-aragon-spain | Microsoft buys 84.4 hectares in Zaragoza for €14M to build its 2nd ...: https://www.iberian.property/news/market-updates/microsoft-buys-84-4-hectares-in-zaragoza-for-eur14m-to-build-its-2nd-data-centre/ | Microsoft gets initial approval for data center campuses in Aragón ...: https://www.datacenterdynamics.com/en/news/microsoft-gets-initial-approval-for-data-center-campuses-in-arag%C3%B3n-spain/ | Microsoft quadruples its investment in AI and Cloud infrastructure in ...: https://news.microsoft.com/source/emea/2024/02/microsoft-quadruples-its-investment-in-ai-and-cloud-infrastructure-in-spain-to-promote-the-deployment-of-responsible-and-secure-artificial-intelligence-in-companies-and-public-administration/?lang=es,Sent to the Review tab: stage,In Review tab
+2026-11-30,P-ES-02,Tillion Aragón campus,"Latest status of the Tillion Aragón campus data centre by Azora in Zaragoza, Aragón, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","\[Highlight start\] The Tillion Aragón campus data centre project developed by Azora \(via its subsidiary Tillion Data Centres\) in Zaragoza, Spain, stands at the following status: \[Highlight end\] [0]
+
+### Key Project Metrics & Status
+
+- Grid / Transmission Capacity: Secured transmission grid connection of 150 MW in the first phase, expandable up to 300 MW. [0]
+- Total Investment: [0]
+  - Up to €2 billion planned by [Azora](https://www.azora.com/en/blog/azora-to-invest-e2-billion-in-zaragoza-data-centre/) for the data centre infrastructure \(with €1.1 billion allocated specifically to the initial 150 MW phase\).
+  - An additional €5 billion expected from end\-users for computing and IT hardware. [0]
+- Planning Permit & Regulatory Status: The Government of Aragón granted the project a Declaration of General Interest \(DIGA\) \(Declaración de Interés General de Aragón\), accelerating administrative and spatial processes. [0]
+- Construction Start: Scheduled to begin in 2026. [0]
+- Expected Opening / Timeline: Phase\-based rollout kicking off with construction in 2026 \(exact operational commissioning dates have not yet been publicly finalized beyond the 2026 ground\-breaking target\). [0]
+- Architects, Engineers & Contractors: Specific third\-party architectural firms, prime engineering houses, or general construction contractors have not been formally disclosed in official announcements by Azora as of early 2026.
+
+### Core Sustainability & Technical Highlights
+
+- Power: Powered 100% by renewable energy via self\-consumption or long\-term Power Purchase Agreements \(PPAs\).
+- Water Usage: Closed\-loop cooling system engineered to restrict annual water consumption to under 2,500 cubic meters.
+- Economic Impact: Estimated contribution of €5.5 billion to regional GDP and av",Azora to invest €2 billion in Zaragoza data centre: https://www.azora.com/en/blog/azora-to-invest-e2-billion-in-zaragoza-data-centre/,"Sent to the Review tab: capacity_mw, capacity_basis",In Review tab
+2026-11-30,P-DE-03,Vantage Bad Vilbel 'Im Schleid' (FRA62),"Latest status of the Vantage Bad Vilbel 'Im Schleid' (FRA62) data centre by Vantage Data Centers in Bad Vilbel, Frankfurt, Germany: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","Here is the latest status overview for the \[Highlight start\] Vantage Data Centers Frankfurt VI \(Bad Vilbel\) Campus — FRA62 \[Highlight end\] located in Bad Vilbel \(Greater Frankfurt, Germany\):
+
+### Project Profile & Status at a Glance
+
+- Short Code / Campus Name: FRA62 – Frankfurt VI \(Bad Vilbel\) Campus
+- Location: Im Schleid industrial area \(north of L3008, east of B3\), Bad Vilbel, Hesse, Germany
+- Current Status: Zoning and planning phase completed/approvals advancing; site targeted for initial operations around 2028 with expansions stretching through 2030. [0]
+
+### Key Metrics & Specifications
+
+- Land Area / Plot Size: \~33 acres \(acquired from the City of Bad Vilbel in July 2024\).
+- Design & Complex Dimensions: Approved for a two\-part complex footprint up to 200 m × 80 m, with a maximum roof height of 32.5 m and an integrated on\-site substation at the southern edge.
+- Power & Utility Provider: Utility electricity supplied via Avacon Netz; targeted PUE of 1.3.
+- Capacity \(IT / Grid\): Specific total megawatt \(MW\) figures have not been officially broken down in public filings beyond the large\-scale regional footprint, though the spatial envelope accommodates a substantial multi\-megawatt enterprise/hyperscale payload.
+- Investment Value: Part of Vantage’s broader multi\-billion\-euro European footprint \(such as the €2.5 billion EMEA partnership transactions\), though an exact standalone figure for FRA62 alone has not been separately itemized in public disclosures. [1]
+
+### Timeline & Milestones
+
+- July 2024: Vantage’s project company formally purchases the land plot in the Im Schleid area from the City of Bad Vilbel.
+- December 4, 2024 – May 21, 2025: Masterplans and drainage/feasibility studies drafted \(e.g., by Ing.\-Büro Hartwig\).
+- May 19, 202",Carrier-Neutral Data Center - Baxtel: https://baxtel.com/data-center/bbikyd | Vantage Data Centers Completes €2.5 Billion Investment ...: https://vantage-dc.com/news/vantage-data-centers-completes-e2-5-billion-investment-partnership-with-investor-consortium-to-accelerate-growth-in-emea/ | 5. Änderung des Bebauungsplans „Im Schleid“: https://rim.ekom21.de/bad-vilbel/sdnetrim/UGhVM0hpd2NXNFdFcExjZan85jEi55LwuPOgVkXKT7ky2NTXUEhk0XqqEmsfKqCH/Erlaeuterungen_Stand_250528.pdf | Bauvorhaben „Vantage Data Centre Projekt FRA62“ in Bad Vilbel: https://rim.ekom21.de/bad-vilbel/sdnetrim/UGhVM0hpd2NXNFdFcExjZfSVqjB-_rKk6zhFvFjeyx9r6GyR1xCQvMqGQ_HTM0HF/RLK-n_324P6_R.plt.pdf,"Up to date (nothing new, or all changes verified and applied)",No action
+2026-11-30,P-SE-02,EdgeConneX Skellefteå campus,"Latest status of the EdgeConneX Skellefteå campus data centre by EdgeConneX (EQT) in Skellefteå, Sweden: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","Here is the latest status of the planned EdgeConneX \(EQT\) data centre campus in Skellefteå, Sweden, \[Highlight start\] based on official announcements and current project data \[Highlight end\] :
+
+- Capacity \(IT or Grid\): Up to 1 gigawatt \(GW\) \(1,000 MW\) of potential capacity, designed to support large\-scale AI and cloud computing workloads. It is planned to be primarily powered by renewable energy. [0]
+- Investment: Specific total financial investment figures have not yet been publicly disclosed by EdgeConneX or EQT.
+- Planning Permit Date: The administrative, zoning, and regulatory approval processes are still underway; a formal local planning permit date has not yet been finalized or issued. [0]
+- Construction Start: Construction has not yet commenced; the project is currently in the initial planning and site acquisition phase. [0]
+- Expected Opening: A target opening or completion date has not yet been officially announced.
+- Named Architects, Engineers, or Contractors: Specific architectural firms, engineering partners, or general construction contractors have not yet been named or publicly detailed.
+- Site Origin: The land/site is being acquired from Lyten \(a global company specializing in lithium\-sulfur batteries and energy storage\). [0]
+
+### Source & Date
+
+- [EdgeConneX Official Press Release](https://www.edgeconnex.com/news/press-releases/edgeconnex-looks-to-enter-swedish-market-as-part-of-european-data-center-expansion-strategy/) \(Published February 27, 2026\): Detailed the initial agreement to acquire the Skellefteå site from Lyten and outlined the 1 GW campus vision. [0]
+
+Would you like to set up a task to receive alerts when EdgeConneX announces construction milestones or planning permit approvals for the Skellefteå campus?
+
+
+### References
+
+[",EdgeConneX Plans Swedish Data Center Campus for AI & Cloud ...: https://www.edgeconnex.com/news/press-releases/edgeconnex-looks-to-enter-swedish-market-as-part-of-european-data-center-expansion-strategy/,"Up to date (nothing new, or all changes verified and applied)",No action
+2026-11-30,P-ES-06,Digital Realty MAD5,"Latest status of the Digital Realty MAD5 data centre by Digital Realty in Madrid, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","\[Highlight start\] Here is the latest status and breakdown for Digital Realty’s MAD5 data centre project in Madrid, Spain \[Highlight end\] :
+
+### Project Overview & Status
+
+- Location: Calle de Alcalá 484, San Blas\-Canillejas district \(within the MaDBit / Julián Camarillo technology and industrial area\), adjacent to Digital Realty's existing MAD4 facility on Calle de Alfonso Gómez.
+- Current Status: Planned / Pre\-construction stage \(land acquisition completed; integrated into the company's regional fiber ring\). [0] [1] [2]
+
+### Key Metrics & Timeline
+
+- IT / Grid Capacity: 20 MW to 24 MW \(IT capacity\). [0] [2]
+- Estimated Investment: \~€300 million for the MAD5 facility \(part of a broader €500 million dual\-region commitment across Madrid and Barcelona announced by Digital Realty\). Land acquisition for the 3\-acre plot was closed at €25 million \($26 million\). [0] [1] [2]
+- Planning Permit / Land Acquisition Date: Land purchase finalized in October 2024, with project details emerging around Digital Realty's Q4 2024 earnings cycle. [0] [1]
+- Construction Start: Not formally detailed or active with heavy construction on\-site yet; tracked in planning phases. [0]
+- Expected Opening / Year Planned: Targeted around 2028 \(exact day/month opening not yet locked down\). [1] [2]
+- Power & Sustainability: Backed by 100% renewable energy via a long\-term Power Purchase Agreement \(PPA\) with Acciona, utilizing low\-water\-usage cooling systems. [2]
+
+### Architects, Engineers, and Contractors
+
+- Owner/Operator: Digital Realty Trust \(owns the building and 3\-acre lot\).
+- Utility Provider: UFD \(Naturgy group\).
+- Design/Engineering Partners: Specific architectural and general construction contractor firms for the main shell and core build\-out have not yet been publi",Calle de Alcalá Data Center in Madrid | Digital Realty: https://www.datacentermap.com/spain/madrid/calle-de-alcal-mad5/ | Digital Realty: MAD5 Data Center - Baxtel: https://baxtel.com/data-center/digital-realty-mad5 | Digital Realty strengthens its commitment to Madrid with a €500 ...: https://madridinvestmentattraction.com/digital-realty-strengthens-its-commitment-to-madrid-with-a-500-million-investmen/,"Sent to the Review tab: capacity_mw, capacity_basis",In Review tab
+2026-11-30,P-FR-02,SoftBank 5 GW AI data centre plan (Hauts-de-France),"Latest status of the SoftBank 5 GW AI data centre plan (Hauts-de-France) data centre by SoftBank Group (partnering with Schneider Electric and EDF) in Hauts-de-France region (Dunkirk/Loon-Plage, Bosquel, Bouchain), France: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The SoftBank Group AI data center initiative in France—announced alongside the [2026 Choose France summit](https://group.softbank/en/news/press/20260531_0)—aims to build up to 5 GW of total AI data center capacity nationwide. [0] [1]
+
+The breakdown of the initial Hauts\-de\-France phase \(Phase 1\) across its three designated sites is outlined below:
+
+### Project Overview & Key Metrics \(Phase 1\)
+
+- Total Planned Capacity \(Phase 1\): 3.1 GW of AI data center capacity \(out of the 5 GW national goal\). [0]
+- Total Investment \(Phase 1\): €45 billion \(52.5 billion\), scaling up to €75 billion \(87.5 billion\) for the full 5 GW program. [1]
+- Target Completion: By 2031. [0]
+- Core Partners: [0] [2] [3]
+  - SoftBank Group & subsidiary SB Energy \(overall development and enclosure manufacturing\)
+  - Schneider Electric \(robotized plant for integrating data center power modules\)
+  - EDF \(partnering specifically on the Bouchain site conversion\) [0] [2] [3]
+
+### Site\-by\-Site Breakdown
+
+| Site Location | Planned Capacity | Land Footprint / Site Details | Status & Timeline \(Late 2026\) |
+| --- | --- | --- | --- |
+| Dunkirk / Loon\-Plage \(Port of Dunkirk\) | 1,300 MW \(1.3 GW\) | \~50 hectares; connected via four underground 400 kV links \(\~4 km\) to the Puythouck substation. Also includes a robotized manufacturing cluster \(enclosures and Schneider power modules\). | Public consultation and guarantor processes initiated \(guarantors appointed October 7, 2026\). Building permits pending. |
+| Bosquel | 1,380 MW \(1.38 GW\) \(split across two phases\) | 64 hectares. | Formal public consultation scheduled/running \(e.g., prior public consultation slated for Nov 2 – Dec 18, 2026\). Permits under preparation. |
+| Bouchain \(Former EDF thermal power plant\) | 400 MW | Sited ","SoftBank Group to Build 5 GW of AI Data Center Capacity in France: https://group.softbank/en/news/press/20260531_0 | SoftBank plans up to 5GW data center buildout in France ...: https://www.datacenterdynamics.com/en/news/softbank-plans-up-to-5gw-data-center-buildout-in-france-investment-of-up-to-75bn/ | Inside SoftBank's US$87bn AI Infrastructure Plans for France: https://datacentremagazine.com/news/inside-softbanks-us87bn-ai-infrastructure-plans-for-france | SoftBank’s pledge strengthens France data centre momentum: https://www.fdiintelligence.com/content/42676764-8232-4f22-8560-f22471ce65bc | Choose France, France 2030: the 15 largest projects - Miles Group: https://www.milesgroup.fr/en/blog/choose-france-france-2030-classement-grands-chantiers","Sent to the Review tab: capacity_mw, capacity_basis",In Review tab
+2026-11-30,P-UK-02,"Vantage South Wales AI Growth Zone expansion (Newport, Bridgend, Bro Tathan)","Latest status of the Vantage South Wales AI Growth Zone expansion (Newport, Bridgend, Bro Tathan) data centre by Vantage Data Centers in Newport / Bridgend / Bro Tathan, United Kingdom: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","\[Highlight start\] Vantage Data Centers is executing a multi\-billion\-pound investment strategy across South Wales—centered around Newport \(CWL1\), Bro Tathan, and Bridgend—to deliver more than 1 GW \(Gigawatt\) of AI\-ready capacity \[Highlight end\] . [0]
+
+### Overview of South Wales AI Growth Zone Expansion
+
+### 1. Newport Campus \(CWL1\)
+
+- Location: Celtic Way, Coedkernew, Newport \(Operational since 2010; one of Europe's largest data center campuses\). [0]
+- Capacity: Expanding to host high\-density AI infrastructure; anchors part of the broader \>1GW regional target. [0]
+- Investment / Commercial Commitments: First major anchor commitment announced in August 2026 with AI cloud company Nebius \(utilising NVIDIA's DSX AI factory reference design\) as part of Nebius's broader $\pounds1.7\text{ billion}$ UK capacity buildout. [0]
+- Planning Permit & Construction: Built upon the existing operational CWL1 footprint with active high\-density retrofits and expansions underway.
+- Sustainability & Design: Backed by 100% certified renewable energy; features closed\-loop water\-recirculating cooling systems with air\-cooled chillers. [0]
+
+### 2. Bro Tathan Campus \(Vale of Glamorgan\)
+
+- Capacity: Approved for up to 120 MW of data storage capacity.
+- Planning Permit Date: Approved at local planning committee by early March 2026.
+- Key Planning / Site Hurdles Addressed: The application navigated environmental and historical assessments coordinated by planning consultants, handling site\-specific issues such as legacy soil PFAS, World War II\-era defense structures, and protected dormouse habitats without requiring a full Environmental Impact Assessment \(EIA\).
+- Planning & Advisory Partner: CarneySweeney \(provided planning advice and services from pre\-application throug","Vantage Data Centers and Nebius Expand UK AI Infrastructure with ...: https://vantage-dc.com/news/vantage-data-centers-and-nebius-expand-uk-ai-infrastructure-with-first-deployment-in-south-wales-ai-growth-zone/ | Vantage Data Centre, Bro Tathan, Vale of Glamorgan: https://stathancommunitycouncil.gov.uk/news/vantage-data-centre-bro-tathan-vale-of-glamorgan/","Sent to the Review tab: stage, capacity_basis",In Review tab
+2026-11-30,P-FR-03,Escaudain Campus,"Latest status of the Escaudain Campus data centre by Data4 Group in Escaudain (Parc des Soufflantes former industrial site, Northern France), France: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","An overview of the Data4 Group data centre campus project at the former Parc des Soufflantes industrial site in Escaudain, Northern France, based on official announcements and corporate disclosures:
+
+### Key Project Metrics & Status
+
+- Campus Name & Location: Escaudain Campus \(Parc des Soufflantes industrial brownfield site, Escaudain, Hauts\-de\-France, France\). [0]
+- Site Area: Spans 33 hectares. [0]
+- Capacity: Up to 700 MW of total capacity upon full build\-out, making it Data4’s largest project in France \(surpassing their 500 MW Paris\-region hubs at former Alcatel and Nokia sites\). [0] [1]
+- Total Investment: Estimated at €5 billion. [0]
+- Status / Launch Date: Officially announced/launched by Data4 on June 12, 2026, following six months of initial feasibility studies after being selected as the exclusive redevelopment partner for the site. [0]
+- Planning Permit & Construction Start: As of the June 2026 official launch announcement, the project completed initial feasibility and stakeholder validation; formal multi\-phase construction timelines and specific statutory planning permit dates continue to progress through local authority filings. [0]
+- Expected Opening: Phased delivery aligned with European cloud and AI demand rollouts \(long\-term multi\-year build\-out\). [0]
+- Architects, Engineers, and Contractors: Specific tier\-1 design, engineering, and construction partners have not yet been publicly itemized in detail by Data4 beyond local stakeholder and regional development collaboration \(such as support from local authorities in Hauts\-de\-France\). [0]
+
+### Sources
+
+- Official [Data4 Group News Release \(June 12, 2026\)](https://www.data4group.com/en/news-data4/in-northern-france-data4-launches-its-largest-data-center-campus-to-support-europes-ai-growt","In Northern France, Data4 launches its largest data center campus ...: https://www.data4group.com/en/news-data4/in-northern-france-data4-launches-its-largest-data-center-campus-to-support-europes-ai-growth/ | Data4 confirms its largest data center project in the North of France: https://www.data4group.com/wp-content/uploads/2026/06/Press-release_Data4-launches-a-new-campus-in-France.pdf","Up to date (nothing new, or all changes verified and applied)",No action
+2026-11-30,P-UK-03,DataVita Lanarkshire AI Growth Zone,"Latest status of the DataVita Lanarkshire AI Growth Zone data centre by DataVita (with CoreWeave) in Airdrie, North Lanarkshire, United Kingdom: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","An overview of the \[Highlight start\] Lanarkshire AI Growth Zone project in Airdrie/Chapelhall, North Lanarkshire, developed by DataVita in partnership with CoreWeave \[Highlight end\] : [0]
+
+### Key Project Details & Status
+
+- Status: Approved and actively under development/expansion \(backed by a £300M debt financing package in August 2026\). [0] [1]
+- Capacity \(IT or Grid\): Full capacity of the initial expanded and new facilities \(DV1 expansion and new DV3 at Chapelhall\) is contracted to CoreWeave under a 15\-year agreement. Community fund metrics are structured around data centre IT load and direct capacity \(calculated via baseline operational loads\). [1] [2]
+- Investment: Stated overall private investment of £8.2 billion across the wider AI Growth Zone framework, underpinned locally by a £300 million debt facility announced in August 2026 \(unlocked by a £202 million guarantee from the UK's National Wealth Fund\). [0] [1]
+- Planning Permit Date: Announced/approved status solidified alongside government AI Growth Zone designations starting January 29, 2026. [0]
+- Construction Start & Rollout: Expansion of DataVita's existing DV1 facility and construction prep for DV3 accelerated following mid\-2026 financial closures, though broader on\-site renewable energy integration timelines have faced public scrutiny and independent review as of July 2026. [1] [3]
+- Expected Opening: Phased rollout proceeding through the late 2020s toward a targeted full\-scale operational horizon by 2030. [3]
+- Named Financial & Strategic Partners: [0] [1]
+  - Lenders / Syndicates: ING \(coordinator/advisor\), ABN AMRO \(agent\), Santander, Scottish National Investment Bank \(SNIB\), and Siemens Financial Services / Siemens Bank.
+  - Ecosystem Partners: Dell Technologies \(established ","Lanarkshire AI Growth Zone: DataVita, CoreWeave & Plans: https://aienergyintelligence.co.uk/uk-data-centre-tracker/lanarkshire-ai-growth-zone | DataVita Secures £300m for data centre rollout: https://blog.datavita.co.uk/blog/datavita-secures-funding-data-centre-expansion | FAQs | Lanarkshire AI Growth Zone - DataVita: https://www.datavita.co.uk/lanarkshire-ai-growth-zone/faqs | Revealed: landmark Scottish AI project has no prospect of meeting ...: https://www.theguardian.com/technology/2026/jul/06/lanarkshire-scotland-ai-datacentre-project-renewable-energy","Up to date (nothing new, or all changes verified and applied)",No action
+2026-11-30,P-DE-04,Vantage Groß-Gerau campus (revived),"Latest status of the Vantage Groß-Gerau campus (revived) data centre by Vantage Data Centers in Groß-Gerau, Frankfurt, Germany: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The Vantage FRA5 campus project in Groß\-Gerau \(near Frankfurt, Germany\) has experienced a dramatic recent trajectory— \[Highlight start\] moving from an initial council rejection in early 2026 to a revived push by Vantage Data Centers \(VDC\) later that autumn \[Highlight end\] . [0] [1]
+
+### Project Overview & Specifications \(FRA5 Campus\)
+
+- Designated Campus Code: FRA5 [0]
+- Location: Lausböhl industrial park \(former ARS Altmann automotive logistics / trucking site\), Neuweg 15, Groß\-Gerau, Hesse, Germany \(approx. 30 km south of Frankfurt\) [0] [1] [2]
+- Site Area: 14.4 hectares \(\~14 hectares\) [0] [1]
+- Planned IT/Grid Capacity: 174 MW total campus capacity \(comprising up to five 4\-story buildings, including individual phases like FRA52 planned at 32 MW\) [0] [2]
+- Targeted Heat Recovery: Up to 30 MW of waste heat contribution slated for a local climate\-neutral district heating network in Groß\-Gerau [2] [3]
+- Estimated Investment: Approximately €2.52 billion \(Vantage proprietary capital; broader customer/ecosystem investments estimated between €13.8 billion and €27.6 billion\) [0] [3]
+- Job Creation Projection: Over 200 permanent full\-time jobs and 600\+ temporary construction jobs [3]
+
+### Chronology & Status Timeline
+
+- 2022: Vantage Data Centers acquires the former trucking/automotive logistics property in Groß\-Gerau.
+- February 9, 2026: The Groß\-Gerau city council votes 18 to 14 to reject entering into contract/zoning negotiations with Vantage, citing that local disadvantages outweighed the benefits and effectively halting the initial municipal path. This marked a rare outright rejection of a hyperscale campus in the Frankfurt region.
+- November 9, 2026: Vantage Data Centers officially revives the effort by submitting a new proposal—titled ""FRA5",Vantage denied permission for data center outside Frankfurt - DCD: https://www.datacenterdynamics.com/en/news/vantage-denied-permission-for-data-center-outside-frankfurt/ | VDC makes a new push for a data center in Groß-Gerau: https://www.iz.de/izgermany/news/-vdc-makes-a-new-push-for-a-data-center-in-gross-gerau-2000050472 | FRA52 Frankfurt - Vantage Data Centers - ocolo: https://www.ocolo.io/colocation/vantage-data-centers/fra52-frankfurt/ | Vantage FRA5 - Building 4 Data Center in Frankfurt: https://www.datacentermap.com/germany/frankfurt/vantage-fra5-building-4/,"Sent to the Review tab: stage, capacity_basis",In Review tab
+2026-11-30,P-SE-01,atNorth SWE04 Sollefteå,"Latest status of the atNorth SWE04 Sollefteå data centre by atNorth in Långsele, Sollefteå, Sweden: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","- Capacity \(IT / Grid\): 300 MW total planned capacity \(on a 50\-hectare plot at Hamre Industrial Park\). [0]
+- Investment: Confirmed as a major multi\-million / large\-scale infrastructure investment by atNorth, though a specific total financial figure has not been publicly itemized in official announcements. [0]
+- Planning Permit / Zoning Date: The site is already fully zoned and prepared for development \(located on Hamre 1 in Hamre Industrial Park, Långsele\), bypassing lengthy preliminary rezoning hurdles. [0]
+- Construction Start: Accelerated timeline supported by pre\-zoned land following the project confirmation in early 2026. [0]
+- Expected Opening: Scheduled to be operational by H1 2028. [0]
+- Named Architects, Engineers, or Contractors: Built using atNorth’s proprietary modular building block design; specific third\-party architectural, engineering, or general contractor firms have not been publicly detailed in atNorth’s primary project announcements. [1]
+
+Source: [atNorth Official Announcement \-](https://www.atnorth.com/news/new-300mw-mega-site-in-solleftea-sweden/) \[Highlight start\] [February 23, 2026](https://www.atnorth.com/news/new-300mw-mega-site-in-solleftea-sweden/) \[Highlight end\] and [atNorth Sollefteå SWE04 Site Overview](https://www.atnorth.com/nordic-data-centers/sweden-data-centers/solleftea-swe04/)
+
+
+### References
+
+[0] [New 300MW mega site in Sollefteå, Sweden](https://www.atnorth.com/news/new-300mw-mega-site-in-solleftea-sweden/) — The new campus is scheduled to be operational by H1 2028, Located at Hamre Industrial Park in Långsele, the new site will be developed on a 50\-hectare plot \(Hamre...
+
+[1] [Sollefteå mega site \- atNorth data centers](https://www.atnorth.com/nordic-data-centers/sweden-data-centers/solleftea-swe04/) — The fa","New 300MW mega site in Sollefteå, Sweden: https://www.atnorth.com/news/new-300mw-mega-site-in-solleftea-sweden/ | Sollefteå mega site - atNorth data centers: https://www.atnorth.com/nordic-data-centers/sweden-data-centers/solleftea-swe04/",Sent to the Review tab: stage,In Review tab
+2026-11-30,P-DE-02,EdgeConneX Heusenstamm (EDCFRA02),"Latest status of the EdgeConneX Heusenstamm (EDCFRA02) data centre by EdgeConneX (EQT) in Heusenstamm, Frankfurt, Germany: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The EdgeConneX Heusenstamm \(EDCFRA02\) data centre project in Heusenstamm \(Frankfurt Metro\), Germany, backed by EdgeConneX \(EQT\), has the following latest status and details:
+
+| Project Attribute | Status & Details |
+| --- | --- |
+| Site Location | Jahnstraße 64, 63150 Heusenstamm, Hesse, Germany \(\~57,000 sqm campus acquired in March 2023\) |
+| Investment | €600 million total planned investment |
+| Capacity \(IT or Grid\) | Not publicly disclosed in detail yet \(planned as a two\-building data centre campus\) |
+| Planning Permit / Committee Date | Reviewed and recommended by the Heusenstamm building committee on January 22, 2025 \(preceding full council approval\) |
+| Construction Start | Not officially commenced / pending final municipal approvals \(land acquired March 2023; proposal discussed January 2025\) |
+| Expected Opening | Targeted / planned around 2027 |
+| Named Architects, Engineers, or Contractors | Specific architectural, engineering, or general contractor firms have not yet been publicly named by EdgeConneX. Power infrastructure includes a planned new power line from Dietzenbach and an integrated northern ""heating center"" for district heating. |
+
+Sources: [Data Center Dynamics \(January 29, 2025\)](https://www.datacenterdynamics.com/en/news/edgeconnnex-proposes-data-center-campus-in-heusenstamm-germany/), [Data Center Map / Baxtel \(2025–2026\)](https://www.datacentermap.com/germany/frankfurt/edgeconnex-heusenstamm-edcfra02/). [0] [1] [2]
+
+Would you like me to set up a task to notify you when EdgeConneX publishes the detailed power capacity \(MW\) or construction start announcements for EDCFRA02?
+
+
+### References
+
+[0] [EdgeConneX proposes data center campus in Heusenstamm ...](https://www.datacenterdynamics.com/en/news/edgeconnnex-proposes-data-cent",EdgeConneX proposes data center campus in Heusenstamm ...: https://www.datacenterdynamics.com/en/news/edgeconnnex-proposes-data-center-campus-in-heusenstamm-germany/ | EdgeConneX: Heusenstamm Data Center: https://baxtel.com/data-center/edgeconnex-heusenstamm | EdgeConneX Heusenstamm: https://www.datacentermap.com/germany/frankfurt/edgeconnex-heusenstamm-edcfra02/,"Sent to the Review tab: stage, permit",In Review tab
+2026-11-30,P-FR-01,Campus IA Fouju,"Latest status of the Campus IA Fouju data centre by Campus IA (MGX, Mistral AI, Nvidia, Bpifrance) in Fouju, Seine-et-Marne, France: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","- Site & Scale: 11 datacenter/HPC buildings spread across an 89–90 hectare site in Fouju, Seine\-et\-Marne, France. [0] [1] [2]
+- Capacity: [0] [1] [2]
+  - Design grid/energy capacity: 1,400 MW total.
+  - IT capacity: 848 MW IT.
+  - Grid connection milestones \(agreed with RTE\): 240 MW by end of 2027; 700 MW by end of 2029; full 1,400 MW design build\-out around 2033. [0] [1] [2]
+- Investment: Estimated at approximately €50 billion total across the project timeline. [1] [2]
+- Planning Permit Date: Building permit filed in March 2026; public inquiry held in May 2026 with a favorable opinion issued. [1]
+- Construction Start: Underway / active phase starting 2026 \(gradual construction through 2038\). [2]
+- Expected Opening / Commissioning: Gradual commissioning set to begin in 2028 \(starting with the first three supercomputer\-equipped buildings\). [0]
+- Architects, Engineers & Contractors: [0] [1] [3]
+  - Technical engineering / project support: SOCOTEC \(supporting design and compliance\).
+  - Grid transmission operator: RTE \(Réseau de Transport d'Électricité\).
+  - Consortium / Ownership: Campus AI \(joint venture between MGX, Bpifrance, Mistral AI, and Nvidia\). [0] [1] [3]
+
+Sources: [DatacentersX](https://datacentersx.com/deployment-campus-ia-france.html) \(October 2026\), [SOCOTEC](https://www.socotec.com/media/client-projects/supporting-development-largest-campus-dedicated-artificial) \(2026\), and [Wikipédia: Campus IA](https://fr.wikipedia.org/wiki/Campus_IA) \(2026\).
+
+Would you like me to:
+
+[Send updates on the prefect's final permit decision and construction milestones for Fouju?](https://www.google.com/search?q=Send%20updates%20on%20the%20prefect's%20final%20permit%20decision%20and%20construction%20milestones%20for%20Fouju?&udm=50)[Provide details on the n","Supporting the development of Europe's largest campus dedicated to artificial intelligence, France | socotec.com: https://www.socotec.com/media/client-projects/supporting-development-largest-campus-dedicated-artificial | Campus IA and Europe's AI Data Centers | DatacentersX: https://datacentersx.com/deployment-campus-ia-france.html | Campus IA - Wikipédia: https://fr.wikipedia.org/wiki/Campus_IA | Bpifrance, Mistral and MGX to Expand Campus AI across France, to ...: https://www.mgx.ae/news-insights/bpifrance-mistral-and-mgx-expand-campus-ai-across-france-deliver-3-gw-network-ai","Sent to the Review tab: investment_eur_m, design_team",In Review tab
+2026-11-30,P-ES-05,AWS La Cartuja campus,"Latest status of the AWS La Cartuja campus data centre by Amazon Web Services in Zaragoza, Aragón, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The latest status of the Amazon Web Services \(AWS\) data centre development tied to the La Cartuja Baja site \(part of AWS's broader multi\-billion\-euro expansion across Aragón, Spain\) reflects active pre\-construction and contractor assignments as of \[Highlight start\] late 2026 \[Highlight end\] . [0]
+
+### Project Overview & Financial Investment
+
+- Total Regional Investment: AWS is investing a massive €33.7 billion \($38.4 billion\) across its overall cloud and AI infrastructure footprint in Aragón \(scaling up from earlier multi\-billion commitments covering multiple hubs\). [1]
+- La Cartuja Baja Civil Works: Public documents submitted to the Government of Aragón and reported by [El Periódico de Aragón via NeoTeo \(November 26, 2026\)](https://www.neoteo.com/en/aws-reportedly-assigns-la-cartuja-data-center-work-to-carbonell-figueras) value the main civil works specifically for the La Cartuja Baja project at approximately €879 million. [0]
+- Capacity \(IT / Grid\): Specific individual IT or grid megawatt \(MW\) figures broken down exclusively for the La Cartuja Baja campus remain part of proprietary/regional master filings, though AWS's overarching Aragón PIGA \(Project of General Interest\) framework spans hundreds of megawatts across its multi\-site network. [1]
+
+### Planning Permits & Regulatory Status
+
+- PIGA Fast\-Track Process: Projects in Aragón leverage the Proyecto de Interés General de Aragón \(PIGA\) fast\-track mechanism designed to compress multi\-year licensing into roughly 12 months. [1]
+- Current Permitting Milestone: [0]
+  - Early partial PIGA authorizations \(such as those from mid\-2025\) covered initial earthworks across key regional nodes.
+  - As of November 24, 2026, reporting from [El Periódico de Aragón](https://www.neoteo.com/en/aws-report",AWS Aragón data center contractor: reported change | NeoTeo: https://www.neoteo.com/en/aws-reportedly-assigns-la-cartuja-data-center-work-to-carbonell-figueras | Fast-track permits turn Spain's Aragon into a $70 billion data centre ...: https://live.euronext.com/en/financial-news/fast-track-permits-turn-spains-aragon-70-billion-data-centre-magnet-what-cost,Sent to the Review tab: stage,In Review tab
+2026-11-30,P-ES-01,QTS Calatorao campus (Project Rhodes),"Latest status of the QTS Calatorao campus (Project Rhodes) data centre by QTS (Blackstone) in Calatorao, Aragón, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","Here is the latest status overview for the \[Highlight start\] QTS Calatorao campus \(Project Rhodes\) data centre development by QTS \(Blackstone\) in Calatorao, Aragón, Spain \[Highlight end\] : [0]
+
+### Key Metrics & Project Specs
+
+- Capacity \(Grid/IT\): Planned for up to 300 MW of total electrical capacity when fully operational across the campus. [1] [2]
+- Investment: Originally announced at €7.5 billion for initial development \(with subsequent phases scaling total projections higher, up to roughly €11.8 billion to €13.5 billion across comprehensive multi\-phase rollouts reported in regional filings\). [0] [2]
+- Footprint / Scale: Situated on a 224\-hectare site \(sector SUI\-4 ""Campus Data Center"", formerly Polígono Europa\-Puerta Sur\). Phase 1 covers roughly 127.5 hectares featuring 8 separate data centre buildings and supporting utility/drainage infrastructure. [0] [1]
+
+### Planning Permits & Timeline Milestones
+
+- October 2024: The Gobierno de Aragón officially declared the project an Investment of Regional Interest \(Inversión de Interés Autonómico\). [0] [2]
+- August 2025: Granted initial approval for the PIGA \(Proyecto de Interés General de Aragón\). [0]
+- 28 September 2026: Received definitive partial approval from the Gobierno de Aragón for site urbanization and foundational infrastructure. [0]
+- Current Permitting Status: The 8 individual Phase\-1 buildings are awaiting final environmental clearance \(autorización ambiental\) from INAGA \(Instituto Aragonés de Gestión Ambiental\). [0]
+- Construction Start & Opening: [0] [1]
+  - Initial major site/urbanization works are lining up, with Phase\-1 building execution projected to span roughly 24 months once final clearances clear.
+  - The first building opening/completion is targeted around 2028, with Phas","QTS: Calatorao Campus Data Center Campus: https://baxtel.com/campus/qts-calatorao-campus | QTS Data Centers: Calatorao Data Center: https://www.datacenters.com/qts-calatorao | Blackstone to develop 300MW data center campus in Aragon, Spain - DCD: https://www.datacenterdynamics.com/en/news/blackstone-to-develop-300mw-data-center-campus-in-aragon-spain/","Sent to the Review tab: stage, investment_eur_m",In Review tab
+2026-11-30,P-ES-08,Meta Talavera de la Reina campus,"Latest status of the Meta Talavera de la Reina campus data centre by Meta in Talavera, Castilla-La Mancha, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The Meta Talavera de la Reina Data Centre Campus in Talavera de la Reina \(Toledo, Castilla\-La Mancha, Spain\) remains in the pre\-construction land\-milestone and administrative phase with physical construction yet to officially start as of \[Highlight start\] late 2026 \[Highlight end\] . [0]
+
+### Key Project Specifications & Status
+
+| Metric / Detail | Status & Data |
+| --- | --- |
+| Capacity \(Grid / Installed\) | 248 MW planned installed capacity reported by El País / regional government sources |
+| Land Area | 191 hectares allocated in the Torrehierro industrial/logistics area of Talavera de la Reina |
+| Estimated Investment | €1,000 million \(€1 billion\) total estimated investment during construction phase \(with \~€713 million projected to directly impact Castilla\-La Mancha’s economy\), plus €30 million annual operational investment post\-launch \(elDiario.es, March 2022\) |
+| Planning & Declaración de Interés Regional | Designated as a Priority / Regional Interest Project \(Proyecto de Excepcional Interés / Interés Regional\) initially announced in early 2022 and moving through local/regional administrative and land approvals by 2023 |
+| Construction Start | Not yet started; land acquisition and administrative milestones have advanced, but actual ground\-breaking has not commenced as of late 2026 \(MRKT30 / industry tracking, November 2026\) |
+| Expected Opening | Not formally dated / pending timeline updates \(delayed past initial projections due to broader macro and permitting timelines\) |
+| Water & Environmental Footprint | Projected to draw \~40.6 million litres/year from public supply \(returning \~38.4 million litres to wastewater\) or up to 504 million litres/year total depending on phase configuration, drawing local pushback from groups like Tu nube","Where Is Spain Building Its Data Centres? Madrid Today, Aragón ...: https://mrkt30.com/where-is-spain-building-its-data-centres/ | Data Centres: Spain's Digital Boom Meets Environmental Limits: https://amwaj-alliance.com/tayyarat/data-centres-spains-digital-boom-meets-environmental-limits/ | Meta quiere instalar un centro de datos en Talavera de la Reina con ...: https://www.eldiario.es/castilla-la-mancha/meta-quiere-instalar-centro-datos-talavera-reina-inversion-1-000-millones-euros_1_8818955.html","Sent to the Review tab: stage, investment_eur_m, permit",In Review tab
+2026-11-30,P-IE-02,Art Data Centres Ennis campus,"Latest status of the Art Data Centres Ennis campus data centre by Art Data Centres in Ennis, Co. Clare, Ireland: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","- Capacity \(IT or Grid\): 200 MW total planned capacity for the campus. [0] [1]
+- Investment: Estimated at €1.6 billion. [0] [1]
+- Planning Permit Date: Originally approved by Clare County Council / An Bord Pleanála with revised conditions finalized on April 5, 2024 \(Ref: Clare County Council 21/757, An Bord Pleanála 314474\). All final legal challenges \(including a judicial review dismissal in March 2026, subsequent appeal refusals, and Ireland's Supreme Court declining a final appeal\) were cleared in October 2026. [0] [2]
+- Construction Start: Entering the pre\-construction phase following the clearance of final Supreme Court hurdles in October 2026; major ground\-breaking timelines are pending. [0] [1]
+- Expected Opening: Phased commissioning/opening timelines have not yet been formally detailed, as the project transitions out of multi\-year litigation. [1]
+- Named Architects, Engineers, and Consultants: [2] [3]
+  - Architectural Design: ARC:MC
+  - Engineering Design: Clifton Scannell Emerson Associates and Hurley Palmer Flatt \(part of HDR\)
+  - Environmental Assessment / Impact Reporting: AWN Consulting and Scott Cawley \(ecology\)
+  - Landscape Assessment: Nicholas de Jong Associates
+  - Planning Consultants: JSA Planning \(John Spain Associates\)
+  - Project / Cost Management Support \(Historical/Local partners\): Tom McNamara Partners [2] [3]
+
+Sources: [Data Centre Review](https://datacentrereview.com/2026/10/irelands-supreme-court-clears-way-for-e1-6bn-ennis-data-centre/) \(October 2026\), [DCAI / Data Centres Ireland Index](https://dcai.ie/data-centres/art-ennis) \(October 2026\), and [DC Pulse](https://dcpulse.com/project/200mw-art-data-centre-campus-ennis).
+
+Would you like more details on the specific [energy/gas generation setup](https://www.google.com/","Ireland's Supreme Court clears way for €1.6bn Ennis data centre: https://datacentrereview.com/2026/10/irelands-supreme-court-clears-way-for-e1-6bn-ennis-data-centre/ | 200MW Art Data Centre Campus Ennis – County Clare: https://dcpulse.com/project/200mw-art-data-centre-campus-ennis | Art Data Centres Ennis: https://dcai.ie/data-centres/art-ennis | Art Data Centre Campus, Ennis, Co. Clare - Tom McNamara Partners: https://www.tommcnamara.ie/art-data-centre-campus--ennis--co-clare","Sent to the Review tab: permit, design_team",In Review tab
+2026-11-30,P-IE-03,Google data center expansion at Grange Castle Business Park,"Latest status of the Google data center expansion at Grange Castle Business Park data centre by Google in South Dublin, Ireland: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","\[Highlight start\] Here is the latest status update on Google’s data center expansion at Grange Castle Business Park in South Dublin, Ireland \[Highlight end\] : [0]
+
+### Project Overview & Status
+
+- Project Phase: Phase 3 of the Google campus \(consisting of an \~72,400 m² / \~779,310 sq ft facility with 8 data halls\). [0] [1] [2]
+- Current Status: Planning Permission Granted on Appeal. After initial rejection by South Dublin County Council in August 2024, the national board An Coimisiún Pleanála overturned the decision and officially approved the development. [0] [1]
+- Key Conditions: Approval is conditional on Google providing evidence of engagement with Power Purchase Agreements \(PPAs\) for renewable energy prior to construction start, and utilizing renewable fuel for backup generators. [1]
+
+### Key Metrics & Financials
+
+- Estimated Investment / Build Value: Approximately €250 million.
+- Physical Scale / Footprint: 72,400 m² across a 50\-acre site footprint \(Phase 3\).
+- Capacity \(IT / Grid\): Specific megawatt \(MW\) IT/grid draw figures haven't been publicly itemized in exact technical filings, though the campus is scoped out for 8 large\-scale data halls subject to strict grid\-capacity and PPA compliance rules.
+- Job Creation: Expected to support hundreds of roles during the construction phase and approximately 50 permanent operational jobs once completed. [1] [2]
+
+### Timeline Milestones
+
+- Planning Application Filed: June 2024
+- Local Council Refusal \(South Dublin County Council\): August 2024 \(cited grid capacity and renewable energy concerns\)
+- An Coimisiún Pleanála Approval Date: September 28 / 29, 2026
+- Construction Start & Expected Opening: Moving past the appeal hurdle in late 2026, formal on\-site construction scheduling and targeted completion",Google receives planning permission to expand data center in ...: https://www.datacenterdynamics.com/en/news/google-receives-planning-permission-to-expand-data-center-in-dublin-ireland/ | Google wins planning permission for Dublin data centre extension: https://www.irishtimes.com/business/2026/09/28/google-wins-planning-permission-for-dublin-data-centre-extension/ | Google €250m Data Centre Expansion Approved in Dublin - LinkedIn: https://www.linkedin.com/posts/daniel-flower-%F0%9F%8C%B8-0244b6125_datacentres-google-grangecastle-activity-7510712490561830912-bKiL,"Up to date (nothing new, or all changes verified and applied)",No action
+2026-11-30,P-ES-03,Zaragoza-WIND campus,"Latest status of the Zaragoza-WIND campus data centre by Merlin Properties in Botorrita, Zaragoza, Spain: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","\[Highlight start\] The Zaragoza\-WIND campus data centre is being developed by [Merlin Properties](https://www.merlinproperties.com/en/c/dia-a-dia/dia-data-center/) \(via its Merlin\-Edged platform\) in Botorrita, Zaragoza province, Spain \[Highlight end\] . [0] [1]
+
+### Key Project Specifications
+
+- IT Capacity: 144 MW of IT capacity.
+- Site Area: \~28.8\-hectare plot in Botorrita.
+- Total Investment: €1,225 million \(€1.225 billion\).
+- Cooling Technology: Features waterless liquid cooling systems for IT equipment.
+- Energy / Self\-Sufficiency: Designed with a high degree of self\-sufficiency in renewable energy integrated into the Aragón green energy landscape. [0] [1] [2]
+
+### Timeline & Status
+
+- Planning & Administrative Approval: Public and administrative approval stages progressed through the regional government of Aragón \(led by President Jorge Azcón\), receiving key regional backing in mid\-2026, though local community scrutiny and governance discussions surfaced around autumn 2026. [0] [1]
+- Construction Start: Early\-stage development and pre\-construction engineering are underway; the project is projected to generate roughly 5,000 construction\-related jobs. [3]
+- Expected Opening / Operation: Scheduled to come on stream and commence operations in the second half of 2029. [0]
+
+### Contractors, Engineers & Architects
+
+- Developer / Platform: Merlin Properties \(Merlin\-Edged network\).
+- Named Architects, Engineers, or General Contractors: Specific third\-party architectural firms, MEP engineering consultants, or main building contractors have not been publicly itemized or officially disclosed in corporate filings or press announcements as of late 2026. [0] [3]
+
+Sources:
+
+- Iberian Property \(November 25, 2026\) \- Merlin to develop €1.2B data centre in Za","Merlin to develop €1.2B data centre in Zaragoza: https://www.iberian.property/news/data-centers/merlin-to-develop-eur1-2b-data-centre-in-zaragoza/ | Merlin faces Botorrita scrutiny over Zaragoza-WIND - DataCentral: https://data-central.co.uk/merlin-faces-botorrita-scrutiny-over-zaragoza-wind/ | Data centers archivos - Merlin Properties Socimi, S.A. (EN): https://www.merlinproperties.com/en/c/dia-a-dia/dia-data-center/ | Zaragoza Data Centre Contractor Accommodation: https://www.bonjour-residences.eu/locations/zaragoza-data-centre-contractor-accommodation",Sent to the Review tab: stage,In Review tab
+2026-11-30,P-UK-01,QTS Cambois campus,"Latest status of the QTS Cambois campus data centre by QTS (Blackstone) in Cambois, Northumberland, United Kingdom: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","### QTS Cambois Campus Overview
+
+- Developer / Operator: QTS \(owned by Blackstone\)
+- Location: Cambois, near Blyth, Northumberland, United Kingdom \(former Blyth power station site, spanning \~100 hectares\)
+- Current Status: Enabling works \(site preparation, vegetation clearance, earthworks, and perimeter fencing approved and underway\) [0] [1] [2]
+
+### Capacity & Scale
+
+- Total IT Capacity: 720 MW planned across the full campus \(comprising 10 individual data center buildings, each delivering 72 MW of IT capacity\) [1] [2]
+- Campus Footprint: Up to 540,000 square meters total building area; each of the 10 planned buildings spans 54,000 square meters across three stories. [2]
+
+### Investment
+
+- Total Investment: Up to £10 billion, ranking as one of the largest private inward infrastructure investments in the UK. [0]
+
+### Timeline & Milestones
+
+- Planning Permit Date: Granted planning permission by Northumberland County Council in March 2025.
+- Enabling / Site Prep Approval: Approved in August 2025 for initial earthworks, site compounds, and land remediation.
+- Projected Opening \(Phase 1\): Expected to open in early 2028 \(consisting of site setup and the first two data center halls\).
+- Full Completion / Onboarding: Phased delivery over a decade, with total campus completion and tenant onboarding targeted by 2035. [0] [2]
+
+### Design, Architecture & Partners
+
+- Architectural Design: Corgan \(serving as the lead architect for QTS's first UK data centre campus\) [2]
+- Key Design Features: Features a first\-of\-its\-kind three\-story data hall configuration, closed\-loop water conservation systems, and signature QTS exterior branding \(such as red panels and walkways\). [0] [2]
+- Source Citations: [0] [1] [2]
+  - Official updates via [Northumberland County Council New","New milestone reached on multi: https://www.northumberland.gov.uk/news/new-milestone-reached-multi-billion-pound-data-centre-project | QTS Cambois Data Centre Campus: capacity, status & energy: https://www.octary.com/data-centres/qts-cambois/ | QTS Data Center Campus Cambois: https://www.corgan.com/projects/qts-data-center-campus-cambois","Sent to the Review tab: stage, capacity_basis, target_online",In Review tab
+2026-11-30,P-DE-01,Data4 Hanau campus (FRA1),"Latest status of the Data4 Hanau campus (FRA1) data centre by Data4 (Brookfield) in Hanau, Hesse, Germany: capacity in MW (IT or grid), investment, planning permit date, construction start, expected opening, and named architects, engineers or contractors. Cite sources with dates.","The status of the Data4 \(backed by Brookfield\) campus \(FRA1\) in Hanau, Hesse, Germany \( \[Highlight start\] located on the former Großauheim military base at Depotstraße \[Highlight end\] \): [0] [1]
+
+### Key Project Metrics & Status
+
+- Capacity \(Grid / IT Power\): 180 MW of available electricity reserves planned for the full campus. [0] [1]
+- Total Investment: Over €2 billion \(scaled up from an initial €1 billion estimate\). [1]
+- Site Size & Location: 25 hectares \(\~61 acres\) on the former Großauheim military site in Hanau \(approx. 30 minutes from central Frankfurt\). [0] [1]
+- Planning Permit / Land Acquisition: Site acquired by Data4 roughly 18 months prior to the 2025 ground\-laying \(around early 2024\); official municipal and state approvals paved the way for the groundbreaking event in late 2025. [1]
+- Construction Start \(Groundbreaking\): September 15, 2025 \(official foundation\-laying ceremony held with regional and state officials\). [1]
+- Expected Opening / Rollout: First data center module planned for 2025/2026 onwards as part of a phased multi\-year campus buildout. [0]
+- Sustainability & Infrastructure Highlights: Designed for 100% decarbonized/renewable energy, BREEAM certification, use of recycled demolition/building materials, and plans for integrating waste heat into Hanau’s local district heating network, alongside an on\-site substation and combined heat and power plant. [1] [2]
+
+### Associated Architects, Engineers, & Partners
+
+- Operator / Developer: Data4 Group \(backed by major infrastructure investor Brookfield\).
+- Architectural & Planning Partners: Hyceon \(TTSP\-HWP Planungsgesellschaft mbH\) providing architectural reviewing, design control, and project leadership for the campus structures.
+- Key Regional & Political Stakeholder",DATA4 | Data Center Frankfurt in Germany: https://www.data4group.com/en/data-center-in-frankfurt-germany/ | Data4 lays the foundations on its first mega campus in Germany: https://www.data4group.com/wp-content/uploads/2025/09/FINAL_ENG_Press-Release-_Data4_Event_Hanau-1.pdf | groundbreaking ceremony for the hanau hyperscale datacentre: https://ttsp-hwp.de/en/news/groundbreaking-ceremony-for-the-hanau-hyperscale-datacentre/ | Andrej Pohajda – Architect at Hyceon (TTSP-HWP ...: https://de.linkedin.com/in/andrej-pohajda,"Sent to the Review tab: capacity_basis, design_team",In Review tab
 2026-11-24,NEW,Vertical Data Central Sweden Data Center (Sweden),discovery,Auto-added 2026-11-24 from AI search; confirmed on https://www.downing-renewables.co.uk/news/downing-renewable-. Check fit and owner.,https://www.downing-renewables.co.uk/news/downing-renewable-developments-expands-into-data-centre-sector,Possible new project: location is only a region; check by hand,Replaced (re-checked next run)
 2026-11-24,NEW,Downing Renewable Developments Central Sweden Data Centre (Sweden),discovery,Auto-added 2026-11-24 from AI search; confirmed on https://www.downing-renewables.co.uk/news/downing-renewable-. Check fit and owner.,https://www.downing-renewables.co.uk/news/downing-renewable-developments-expands-into-data-centre-sector,Possible new project: location is only a region; check by hand,Replaced (re-checked next run)
 2026-11-24,NEW,Retelit Milan and Rome Data Centre Deployments (Italy),discovery,Auto-added 2026-11-24 from AI search; confirmed on https://bebeez.eu/2026/11/23/retelit-secures-e50m-extra-for-. Check fit and owner.,https://bebeez.eu/2026/11/23/retelit-secures-e50m-extra-for-data-center-expansion/,"Possible new project, but not a single named campus (programme, plan or portfolio): check by hand",Replaced (re-checked next run)

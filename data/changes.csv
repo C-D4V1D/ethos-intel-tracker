@@ -1,4 +1,24 @@
 date,item_type,item_id,item_name,field,old_value,new_value,impact,source,logged_by
+2026-11-30,projects,P-DE-06,Langenhorn Data Center Project,permit,,2026-08-26,Auto-updated: value found on the cited page,SRC101,AI (verified)
+2026-11-30,projects,P-DE-06,Langenhorn Data Center Project,design_team,Not public,Spine Architects,Auto-updated: value found on the cited page,SRC106,AI (verified)
+2026-11-30,projects,P-FR-04,Verne / Ardian Group (Paris-Villaroche),investment_eur_m,,5000,Auto-updated: value found on the cited page,SRC107,AI (verified)
+2026-11-30,projects,P-FR-04,Verne / Ardian Group (Paris-Villaroche),target_online,,2030,Auto-updated: value found on the cited page,SRC107,AI (verified)
+2026-11-30,projects,P-IT-02,Moncalieri Hyperscale Data Centre Project,permit,,2026-09-17,Auto-updated: value found on the cited page,SRC082,AI (verified)
+2026-11-30,projects,P-DE-03,Vantage Bad Vilbel 'Im Schleid' (FRA62),target_online,,2028,Auto-updated: value found on the cited page,SRC108,AI (verified)
+2026-11-30,projects,P-DE-03,Vantage Bad Vilbel 'Im Schleid' (FRA62),design_team,Not public,"TTSP HWP Consultants GmbH, Ing.-Büro Hartwig",Auto-updated: value found on the cited page,SRC109,AI (verified)
+2026-11-30,projects,P-FR-02,SoftBank 5 GW AI data centre plan (Hauts-de-France),design_team,Not public,Schneider Electric,Auto-updated: value found on the cited page,SRC078,AI (verified)
+2026-11-30,projects,P-FR-01,Campus IA Fouju,stage,Permitted,Under construction,Auto-updated: value found on the cited page,SRC110,AI (verified)
+2026-11-30,projects,P-FR-01,Campus IA Fouju,construction_start,,2026,Auto-updated: value found on the cited page,SRC111,AI (verified)
+2026-11-30,projects,P-ES-05,AWS La Cartuja campus,investment_eur_m,,879,Auto-updated: value found on the cited page,SRC112,AI (verified)
+2026-11-30,projects,P-ES-05,AWS La Cartuja campus,design_team,Not public,Carbonell Figueras,Auto-updated: value found on the cited page,SRC112,AI (verified)
+2026-11-30,projects,P-IE-03,Google data center expansion at Grange Castle Business Park,investment_eur_m,,250,Auto-updated: value found on the cited page,SRC113,AI (verified)
+2026-11-30,projects,P-DE-01,Data4 Hanau campus (FRA1),target_online,,2025,Auto-updated: value found on the cited page,SRC114,AI (verified)
+2026-11-30,projects,P-ES-09,AI campus in Granada,(new item),,added,New project found automatically and confirmed on a source page,SRC115,AI (verified)
+2026-11-30,projects,P-UK-05,Iver Data Centre (Ridgeway Distribution Centre),(new item),,added,New project found automatically and confirmed on a source page,SRC116,AI (verified)
+2026-11-30,projects,P-UK-06,Slough DC1,(new item),,added,New project found automatically and confirmed on a source page,SRC117,AI (verified)
+2026-11-30,projects,P-FR-05,Calcore (Normandy Project),(new item),,added,New project found automatically and confirmed on a source page,SRC118,AI (verified)
+2026-11-30,projects,P-SE-03,"Stendörren Data Centre, Södertälje (Almnäs)",(new item),,added,New project found automatically and confirmed on a source page,SRC119,AI (verified)
+2026-11-30,projects,P-IT-03,Eni-Khazna joint venture Lombardy hub,(new item),,added,New project found automatically and confirmed on a source page,SRC120,AI (verified)
 2026-11-24,projects,P-ES-02,Tillion Aragón campus,permit,,2024,Auto-updated: value found on the cited page,SRC084,AI (verified)
 2026-11-24,projects,P-ES-02,Tillion Aragón campus,target_online,,2028,Auto-updated: value found on the cited page,SRC098,AI (verified)
 2026-11-24,projects,P-UK-02,"Vantage South Wales AI Growth Zone expansion (Newport, Bridgend, Bro Tathan)",design_team,Not public,"CarneySweeney, Hoare Lea",Auto-updated: value found on the cited page,SRC099,AI (verified)
@@ -121,3 +141,19 @@ date,item_type,item_id,item_name,field,old_value,new_value,impact,source,logged_
 2026-11-24,Pipeline,P-IE-04,Keppel Citywest,Source IDs,Low,Medium,"Existing site (built 2000), not a new project",,auto
 2026-11-24,sources,SRC105,Data centre sector rejects the new decree and will use all legal routes,(new item),,added,New item to review,,auto
 2026-11-24,sources,SRC104,Green light for expansion of £500m Surrey data centre campus,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC116,UK Data Centre Intelligence — Week Commencing 28 September 2026 | Armason,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC106,Uniq Land plant Rechenzentrum mit 150 MW Anschlussleistung,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC109,https://rim.ekom21.de/bad-vilbel/sdnetrim/UGhVM0hpd2NXNFdFcExjZan85jEi55LwuPOgVkXKT7ky2NTXUEhk0XqqEmsfKqCH/Erlaeuterungen_Stand_250528.pdf,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC107,"A l’occasion de Choose France, Ardian et Verne annoncent le développement en Île-de-France d’un pôle d’infrastructures numériques au service",(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC112,AWS Aragón data center contractor: reported change | NeoTeo,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC120,Data centres: EU gives the green light to the Eni-Khazna joint venture. Lombardy hub set to accelerate - Il Sole 24 ORE,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC110,Campus IA and Europe's AI Data Centers | DatacentersX,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC115,"Alto Infrastructure breaks ground on 70MW AI campus in Granada, Spain - DCD",(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC108,Carrier-Neutral Data Center,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC113,#datacentres #google #grangecastle #dublinconstruction #planningapproved #irishconstruction #constructionopportunities #constructionpipeline,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC117,https://www.mordorintelligence.com/dci/uk-data-centre-projects,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC118,Calcore plans €110m biomass-powered data centre - DataCentral,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC111,https://fr.wikipedia.org/wiki/Campus_IA,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC119,Data center projects in Sweden: sourced tracker · DataCenterSweden,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC114,DATA4 | Data Center Frankfurt in Germany | Data Center in Frankfurt,(new item),,added,New item to review,,auto
+2026-11-30,sources,SRC036,"Engineering a sustainable mega campus (Deerns with TTSP, Hanau)",link_status,BLOCKED,OK (archive),Source needs attention,,auto
