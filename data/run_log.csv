@@ -402,3 +402,15 @@ run_at,step,status,detail,credits_used
 2026-12-02 04:30 UTC,detect_changes,ok,0 changes logged,0
 2026-12-02 04:30 UTC,build_tracker,failed,AttributeError: 'MergedCell' object attribute 'value' is read-only,0
 2026-12-02 04:30 UTC,run_all,done,workbook rebuilt in output/,0
+2026-12-03 08:59 UTC,run_all,start,light,0
+2026-12-03 08:59 UTC,sync_from_excel,ok,0 edited cells and 0 new rows taken from onedrive_copy.xlsx,0
+2026-12-03 08:59 UTC,owner_layout,ok,1928 layout changes kept from the OneDrive copy,0
+2026-12-03 08:59 UTC,onedrive,ok,pulled edits from OneDrive copy (0 changes taken),0
+2026-12-03 08:59 UTC,sync_from_excel,skipped,Ethos_European_DC_Intelligence_Tracker.xlsx not found,0
+2026-12-03 09:00 UTC,news_watch,ok,"RSS: 35 queries ({'rss': 34, 'bing_rss': 1}), 13 new articles, 0 failed; first error: rss: HTTPError 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Vantage%20Newport%20CWL1%20Nebius%20wh",0
+2026-12-03 09:01 UTC,tender_watch,ok,"TED: 82 matches, 2 new (API total 95); FTS: 0 matches, 0 new",0
+2026-12-03 09:03 UTC,enrich,ok,news summarised 13; tenders triaged 2; events rated 0; source dates 0; accounts noted 10; briefing written,0
+2026-12-03 09:05 UTC,next_actions,ok,35 suggestions; Gemini rewrote 25,0
+2026-12-03 09:06 UTC,detect_changes,ok,0 changes logged,0
+2026-12-03 09:06 UTC,build_tracker,failed,AttributeError: 'MergedCell' object attribute 'value' is read-only,0
+2026-12-03 09:06 UTC,run_all,done,workbook rebuilt in output/,0
