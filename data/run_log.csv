@@ -463,3 +463,21 @@ run_at,step,status,detail,credits_used
 2026-12-08 01:01 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 321, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 100, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
 2026-12-08 01:01 UTC,run_all,done,workbook rebuilt in output/,0
 2026-12-08 01:01 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
+2026-12-08 19:29 UTC,run_all,start,light,0
+2026-12-08 19:29 UTC,onedrive,ok,OneDrive copy unchanged since the last upload; nothing to pull,0
+2026-12-08 19:29 UTC,sync_from_excel,skipped,Ethos_European_DC_Intelligence_Tracker.xlsx not found,0
+2026-12-08 19:30 UTC,news_watch,ok,"RSS: 35 queries ({'rss': 35}), 6 new articles, 0 failed",0
+2026-12-08 19:30 UTC,tender_watch,ok,"TED failed: TED HTTP 429: <html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx/1.31.9</center>
+</body>
+</html>
+; FTS: 3 matches, 1 new",0
+2026-12-08 19:34 UTC,enrich,ok,news summarised 6; tenders triaged 1; events rated 0; source dates 0; accounts noted 10; briefing written,0
+2026-12-08 19:39 UTC,next_actions,ok,35 suggestions; Gemini rewrote 25,0
+2026-12-08 19:39 UTC,detect_changes,ok,0 changes logged,0
+2026-12-08 19:39 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 327, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 101, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
+2026-12-08 19:39 UTC,run_all,done,workbook rebuilt in output/,0
+2026-12-08 19:39 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
