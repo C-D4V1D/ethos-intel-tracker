@@ -450,3 +450,16 @@ run_at,step,status,detail,credits_used
 2026-12-06 16:26 UTC,detect_changes,ok,0 changes logged,0
 2026-12-06 16:26 UTC,build_tracker,failed,AttributeError: 'MergedCell' object attribute 'value' is read-only,0
 2026-12-06 16:26 UTC,run_all,done,workbook rebuilt in output/,0
+2026-12-08 00:55 UTC,run_all,start,light,0
+2026-12-08 00:55 UTC,sync_from_excel,ok,0 edited cells and 0 new rows taken from onedrive_copy.xlsx,0
+2026-12-08 00:55 UTC,owner_layout,ok,1928 layout changes kept from the OneDrive copy,0
+2026-12-08 00:55 UTC,onedrive,ok,pulled edits from OneDrive copy (0 changes taken),0
+2026-12-08 00:55 UTC,sync_from_excel,skipped,Ethos_European_DC_Intelligence_Tracker.xlsx not found,0
+2026-12-08 00:56 UTC,news_watch,ok,"RSS: 35 queries ({'rss': 35}), 3 new articles, 0 failed",0
+2026-12-08 00:57 UTC,tender_watch,ok,"TED: 79 matches, 3 new (API total 91); FTS: 2 matches, 1 new",0
+2026-12-08 00:58 UTC,enrich,ok,news summarised 3; tenders triaged 4; events rated 0; source dates 0; accounts noted 10; briefing written,0
+2026-12-08 01:01 UTC,next_actions,ok,35 suggestions; Gemini rewrote 25,0
+2026-12-08 01:01 UTC,detect_changes,ok,0 changes logged,0
+2026-12-08 01:01 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 321, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 100, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
+2026-12-08 01:01 UTC,run_all,done,workbook rebuilt in output/,0
+2026-12-08 01:01 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
