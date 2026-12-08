@@ -16,6 +16,7 @@ import copy
 import json
 
 from openpyxl import load_workbook
+from openpyxl.cell.cell import MergedCell
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
@@ -224,8 +225,11 @@ def apply(wb) -> int:
                     _restyle(ws[f"{col}{r}"], d)
                 n += 1
         for coord, v in s.get("values", {}).items():
-            if str(ws[coord].value) == v["from"]:
-                ws[coord].value = v["to"]
+            cell = ws[coord]
+            if isinstance(cell, MergedCell):  # inside a merged range: openpyxl cannot write it
+                continue
+            if str(cell.value) == v["from"]:
+                cell.value = v["to"]
                 n += 1
     return n
 
