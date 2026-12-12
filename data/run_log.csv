@@ -503,3 +503,14 @@ run_at,step,status,detail,credits_used
 2026-12-11 00:08 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 338, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 105, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
 2026-12-11 00:08 UTC,run_all,done,workbook rebuilt in output/,0
 2026-12-11 00:08 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
+2026-12-12 00:27 UTC,run_all,start,light,0
+2026-12-12 00:27 UTC,onedrive,ok,OneDrive copy unchanged since the last upload; nothing to pull,0
+2026-12-12 00:27 UTC,sync_from_excel,skipped,Ethos_European_DC_Intelligence_Tracker.xlsx not found,0
+2026-12-12 00:28 UTC,news_watch,ok,"RSS: 35 queries ({'rss': 35}), 6 new articles, 0 failed",0
+2026-12-12 00:28 UTC,tender_watch,ok,"TED: 76 matches, 0 new (API total 87); FTS: 2 matches, 1 new",0
+2026-12-12 00:30 UTC,enrich,ok,news summarised 6; tenders triaged 1; events rated 0; source dates 0; accounts noted 10; briefing written,0
+2026-12-12 00:32 UTC,next_actions,ok,35 suggestions; Gemini rewrote 25,0
+2026-12-12 00:32 UTC,detect_changes,ok,0 changes logged,0
+2026-12-12 00:32 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 344, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 106, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
+2026-12-12 00:32 UTC,run_all,done,workbook rebuilt in output/,0
+2026-12-12 00:32 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
