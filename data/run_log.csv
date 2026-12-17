@@ -574,3 +574,14 @@ run_at,step,status,detail,credits_used
 2026-12-16 18:03 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 366, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 116, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
 2026-12-16 18:03 UTC,run_all,done,workbook rebuilt in output/,0
 2026-12-16 18:03 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
+2026-12-17 14:18 UTC,run_all,start,light,0
+2026-12-17 14:18 UTC,onedrive,ok,OneDrive copy unchanged since the last upload; nothing to pull,0
+2026-12-17 14:18 UTC,sync_from_excel,skipped,Ethos_European_DC_Intelligence_Tracker.xlsx not found,0
+2026-12-17 14:19 UTC,news_watch,ok,"RSS: 35 queries ({'rss': 35}), 7 new articles, 0 failed",0
+2026-12-17 14:20 UTC,tender_watch,ok,"TED: 83 matches, 2 new (API total 97); FTS: 1 matches, 0 new",0
+2026-12-17 14:25 UTC,enrich,ok,"news summarised 1; tenders triaged 2; events rated 0; source dates 0; accounts noted 10; briefing written; 1 AI batches failed (first: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90))",0
+2026-12-17 14:27 UTC,next_actions,ok,"35 suggestions; Gemini rewrote 11; Gemini stopped: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",0
+2026-12-17 14:27 UTC,detect_changes,ok,0 changes logged,0
+2026-12-17 14:27 UTC,build_tracker,ok,"Ethos_European_DC_Intelligence_Tracker.xlsx: {'Projects': 35, 'Accounts': 10, 'Markets scored': 8, 'Sources': 120, 'Change-log entries': 158, 'News items': 373, 'AI scans': 61, 'Grid data months': 24, 'Public tenders': 118, 'Waiting for your decision': 60, 'Hiring signals': 4, 'Events': 11}",0
+2026-12-17 14:27 UTC,run_all,done,workbook rebuilt in output/,0
+2026-12-17 14:28 UTC,onedrive,ok,uploaded; view link https://1drv.ms/x/c/3aac4f65e8a264b6/IQB3yoSBMt6RSITvvHjY4YmBAQZQAfnt5KXRF7giAYKJq5A,0
